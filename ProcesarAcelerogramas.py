@@ -217,9 +217,9 @@ def procesar_y_filtrar_acelerogramas():
         print(f"\n[ERROR CRÍTICO al generar el Excel de ETABS]: {e}")
 
 def generar_excel_etabs_completo(folder_filtrados):
-    SF_SUBDUCCION = 1.05
-    SF_PROF_INTERMEDIA = 1.6
-    CONSTANT_DAMPING = 0.02
+    SF_SUBDUCCION = 1.05 #Factor de escalamiento subducción
+    SF_PROF_INTERMEDIA = 1.6 #Factor de escalamiento Porfundidad Intermedia
+    CONSTANT_DAMPING = 0.02 #Amortiguamiento constante (2%)
 
     excel_path = os.path.join(folder_filtrados, "Acelerogramas_ETABS_Format.xlsx")
 
